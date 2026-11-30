@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="light_mode.svg" />
-  <img alt="Fputradf's GitHub profile" src="dark_mode.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg?v=2" />
+  <source media="(prefers-color-scheme: light)" srcset="light_mode.svg?v=2" />
+  <img alt="Fputradf's GitHub profile" src="dark_mode.svg?v=2" />
 </picture>
 
 <p align="center">
@@ -10,11 +10,11 @@
   <a href="https://instagram.com/naathzu"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
 </p>
 
-[![](https://raw.githubusercontent.com/Fputradf/Fputradf/main/profile-summary-card-output/tokyonight/0-profile-details.svg)](https://github.com/Fputradf/Fputradf)
+[![](https://raw.githubusercontent.com/Fputradf/Fputradf/main/profile-summary-card-output/tokyonight/0-profile-details.svg?v=2)](https://github.com/Fputradf/Fputradf)
 
-[![](https://raw.githubusercontent.com/Fputradf/Fputradf/main/profile-summary-card-output/tokyonight/1-repos-per-language.svg)](https://github.com/Fputradf/Fputradf) [![](https://raw.githubusercontent.com/Fputradf/Fputradf/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg)](https://github.com/Fputradf/Fputradf)
+[![](https://raw.githubusercontent.com/Fputradf/Fputradf/main/profile-summary-card-output/tokyonight/1-repos-per-language.svg?v=2)](https://github.com/Fputradf/Fputradf) [![](https://raw.githubusercontent.com/Fputradf/Fputradf/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg?v=2)](https://github.com/Fputradf/Fputradf)
 
-[![](https://raw.githubusercontent.com/Fputradf/Fputradf/main/profile-summary-card-output/tokyonight/3-stats.svg)](https://github.com/Fputradf/Fputradf) [![](https://raw.githubusercontent.com/Fputradf/Fputradf/main/profile-summary-card-output/tokyonight/4-productive-time.svg)](https://github.com/Fputradf/Fputradf)
+[![](https://raw.githubusercontent.com/Fputradf/Fputradf/main/profile-summary-card-output/tokyonight/3-stats.svg?v=2)](https://github.com/Fputradf/Fputradf) [![](https://raw.githubusercontent.com/Fputradf/Fputradf/main/profile-summary-card-output/tokyonight/4-productive-time.svg?v=2)](https://github.com/Fputradf/Fputradf)
 
 ## 🛠️ Tech Stack
 
