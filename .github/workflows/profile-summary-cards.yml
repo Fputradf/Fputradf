@@ -22,4 +22,4 @@ jobs:
           TZ: Asia/Jakarta
         with:
           USERNAME: ${{ github.repository_owner }}
-          timeZone: Asia/Jakarta
+          UTC_OFFSET: 7
