@@ -40,40 +40,13 @@
 
 <h2 align="center">🛠️ Tech Stack</h2>
 
-<table align="center">
-  <tr>
-    <th align="center">Backend</th>
-    <th align="center">Frontend &amp; Mobile</th>
-  </tr>
-  <tr>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=php,laravel,nodejs,python,flask,java&perline=6" alt="Backend" />
-    </td>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=html,css,js,ts,flutter,dart,androidstudio&perline=7" alt="Frontend & Mobile" />
-    </td>
-  </tr>
-  <tr>
-    <th align="center">Database &amp; Cloud</th>
-    <th align="center">DevOps &amp; Server</th>
-  </tr>
-  <tr>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=mysql,firebase&perline=6" alt="Database & Cloud" />
-    </td>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=docker,kubernetes,nginx,jenkins,linux&perline=5" alt="DevOps & Server" />
-    </td>
-  </tr>
-  <tr>
-    <th align="center" colspan="2">Tools &amp; Hardware</th>
-  </tr>
-  <tr>
-    <td align="center" colspan="2">
-      <img src="https://skillicons.dev/icons?i=git,figma,postman,arduino&perline=4" alt="Tools & Hardware" />
-    </td>
-  </tr>
-</table>
+| Kategori | Teknologi & Tools |
+| :--- | :--- |
+| 🌐 **Backend & Web** | `PHP` , `Laravel` , `Blade` , `Node.js` , `Python` , `Flask` , `Java` , `RESTful API` |
+| 📱 **Mobile Development** | `Flutter` , `Dart` , `Kotlin` , `Android Studio` |
+| 🎨 **Frontend & Styling** | `HTML5` , `CSS3` , `JavaScript` , `TypeScript` , `Tailwind CSS` , `Bootstrap` |
+| 🗄️ **Database & Storage** | `MySQL` , `Firebase / Firestore` |
+| ⚙️ **DevOps & Tooling** | `Git` , `GitHub Actions` , `Docker` , `Kubernetes` , `Nginx` , `Jenkins` , `Linux` , `Postman` , `Figma` , `Arduino` |
 
 <h2 align="center">🚀 Featured Projects</h2>
 
