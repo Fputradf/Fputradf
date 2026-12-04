@@ -75,6 +75,15 @@
   </tr>
 </table>
 
+<h2 align="center">🚀 Featured Projects</h2>
+
+| Proyek | Deskripsi | Tech Stack | Repositori |
+| :--- | :--- | :--- | :---: |
+| 💼 **AreaKerja** | Platform web portal lowongan kerja dan manajemen rekrutmen berbasis Laravel. | `Laravel` `Blade` `PHP` `Docker` | [Lihat Kode →](https://github.com/Fputradf/AreaKerja_web) |
+| 🗺️ **SatuRute** | Sistem backend & API manajemen rute perjalanan (terintegrasi dengan [Frontend](https://github.com/Fputradf/SatuRute-Frontend-MagangJogja)). | `TypeScript` `JavaScript` `Python` | [Lihat Kode →](https://github.com/Fputradf/SatuRute-Backend-MagangJogja) |
+| 🏠 **Seven Kos** | Aplikasi web manajemen kost dan pemesanan kamar untuk Seven Inc. | `Laravel` `Blade` `PHP` `JS` | [Lihat Kode →](https://github.com/Fputradf/seven-kost) |
+| 🧵 **UMKM Batik** | Aplikasi mobile katalog dan pemasaran produk untuk UMKM Batik. | `Flutter` `Dart` `Kotlin` | [Lihat Kode →](https://github.com/Fputradf/umkm_batik-main) |
+
 <h2 align="center">🐍 Contribution</h2>
 
 <picture>
