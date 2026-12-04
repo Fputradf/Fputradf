@@ -43,10 +43,10 @@
 | Kategori | Teknologi & Tools |
 | :--- | :--- |
 | 🌐 **Backend & Web** | `PHP` , `Laravel` , `Blade` , `Node.js` , `Python` , `Flask` , `Java` , `RESTful API` |
-| 📱 **Mobile Development** | `Flutter` , `Dart` , `Kotlin` , `Android Studio` |
+| 📱 **Mobile Development** | `Flutter` , `Dart` , `Android Studio` |
 | 🎨 **Frontend & Styling** | `HTML5` , `CSS3` , `JavaScript` , `TypeScript` , `Tailwind CSS` , `Bootstrap` |
-| 🗄️ **Database & Storage** | `MySQL` , `Firebase / Firestore` |
-| ⚙️ **DevOps & Tooling** | `Git` , `GitHub Actions` , `Docker` , `Kubernetes` , `Nginx` , `Jenkins` , `Linux` , `Postman` , `Figma` , `Arduino` |
+| 🗄️ **Database & Storage** | `MySQL` , `Firebase` |
+| ⚙️ **DevOps & Tooling** | `Git` , `GitHub Actions` , `Docker` , `Kubernetes` , `Nginx` , `Jenkins` , `Linux` , `Postman` , `Arduino` |
 
 <h2 align="center">🚀 Featured Projects</h2>
 
