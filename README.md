@@ -1,8 +1,12 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg?v=2" />
-  <source media="(prefers-color-scheme: light)" srcset="light_mode.svg?v=2" />
-  <img alt="Fputradf's GitHub profile" src="dark_mode.svg?v=2" />
+  <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg?v=3" />
+  <source media="(prefers-color-scheme: light)" srcset="light_mode.svg?v=3" />
+  <img alt="Fputradf's GitHub profile" src="dark_mode.svg?v=3" />
 </picture>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=520&lines=Backend+Developer+%26+Software+Engineer;Laravel+%7C+Flutter+%7C+Docker+%7C+Machine+Learning" alt="Typing SVG" />
+</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/muhammad-fajar-45682228b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
@@ -16,13 +20,44 @@
 
 [![](https://raw.githubusercontent.com/Fputradf/Fputradf/main/profile-summary-card-output/tokyonight/3-stats.svg?v=2)](https://github.com/Fputradf/Fputradf) [![](https://raw.githubusercontent.com/Fputradf/Fputradf/main/profile-summary-card-output/tokyonight/4-productive-time.svg?v=2)](https://github.com/Fputradf/Fputradf)
 
-## 🛠️ Tech Stack
+<h2 align="center">🛠️ Tech Stack</h2>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=php,laravel,nodejs,python,flask,java,html,css,js,ts,flutter,dart,androidstudio,mysql,firebase,docker,kubernetes,nginx,jenkins,linux,git,figma,postman,arduino&perline=8" alt="Tech Stack" />
-</p>
+<table align="center">
+  <tr>
+    <th align="center">Backend</th>
+    <th align="center">Frontend &amp; Mobile</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=php,laravel,nodejs,python,flask,java&perline=6" alt="Backend" />
+    </td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=html,css,js,ts,flutter,dart,androidstudio&perline=7" alt="Frontend & Mobile" />
+    </td>
+  </tr>
+  <tr>
+    <th align="center">Database &amp; Cloud</th>
+    <th align="center">DevOps &amp; Server</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=mysql,firebase&perline=6" alt="Database & Cloud" />
+    </td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=docker,kubernetes,nginx,jenkins,linux&perline=5" alt="DevOps & Server" />
+    </td>
+  </tr>
+  <tr>
+    <th align="center" colspan="2">Tools &amp; Hardware</th>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">
+      <img src="https://skillicons.dev/icons?i=git,figma,postman,arduino&perline=4" alt="Tools & Hardware" />
+    </td>
+  </tr>
+</table>
 
-## 🐍 Contribution
+<h2 align="center">🐍 Contribution</h2>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Fputradf/Fputradf/output/github-snake-dark.svg" />
