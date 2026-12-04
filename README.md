@@ -1,60 +1,40 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg?v=4" />
-  <source media="(prefers-color-scheme: light)" srcset="light_mode.svg?v=4" />
-  <img alt="Fputradf's GitHub profile" src="dark_mode.svg?v=4" />
+  <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg?v=5" />
+  <source media="(prefers-color-scheme: light)" srcset="light_mode.svg?v=5" />
+  <img alt="Fputradf's GitHub profile" src="dark_mode.svg?v=5" />
 </picture>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=600&size=21&pause=1200&color=58A6FF&center=true&vCenter=true&width=560&lines=Backend+Developer+%26+Software+Engineer;Laravel+%7C+Flutter+%7C+Docker+%7C+Machine+Learning" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=600&size=21&pause=1200&color=38BDF8&center=true&vCenter=true&width=560&lines=Backend+Developer+%26+Software+Engineer;Laravel+%7C+Flutter+%7C+Docker+%7C+Machine+Learning" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/muhammad-fajar-45682228b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:muhammadfajar1250@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://instagram.com/naathzu"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+  <a href="https://www.linkedin.com/in/muhammad-fajar-45682228b/"><img src="https://img.shields.io/badge/LinkedIn-0284C7?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:muhammadfajar1250@gmail.com"><img src="https://img.shields.io/badge/Email-0EA5E9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://instagram.com/naathzu"><img src="https://img.shields.io/badge/Instagram-38BDF8?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/Fputradf/Fputradf">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Fputradf/Fputradf/main/profile-summary-card-output/github_dark/0-profile-details.svg?v=3" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Fputradf/Fputradf/main/profile-summary-card-output/github/0-profile-details.svg?v=3" />
-      <img alt="Profile Details" src="https://raw.githubusercontent.com/Fputradf/Fputradf/main/profile-summary-card-output/github_dark/0-profile-details.svg?v=3" />
-    </picture>
+    <img alt="Profile Details" src="https://raw.githubusercontent.com/Fputradf/Fputradf/main/profile-summary-card-output/react/0-profile-details.svg?v=4" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://github.com/Fputradf/Fputradf">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Fputradf/Fputradf/main/profile-summary-card-output/github_dark/1-repos-per-language.svg?v=3" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Fputradf/Fputradf/main/profile-summary-card-output/github/1-repos-per-language.svg?v=3" />
-      <img alt="Repos per Language" src="https://raw.githubusercontent.com/Fputradf/Fputradf/main/profile-summary-card-output/github_dark/1-repos-per-language.svg?v=3" />
-    </picture>
+    <img alt="Repos per Language" src="https://raw.githubusercontent.com/Fputradf/Fputradf/main/profile-summary-card-output/react/1-repos-per-language.svg?v=4" />
   </a>
   <a href="https://github.com/Fputradf/Fputradf">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Fputradf/Fputradf/main/profile-summary-card-output/github_dark/2-most-commit-language.svg?v=3" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Fputradf/Fputradf/main/profile-summary-card-output/github/2-most-commit-language.svg?v=3" />
-      <img alt="Most Commit Language" src="https://raw.githubusercontent.com/Fputradf/Fputradf/main/profile-summary-card-output/github_dark/2-most-commit-language.svg?v=3" />
-    </picture>
+    <img alt="Most Commit Language" src="https://raw.githubusercontent.com/Fputradf/Fputradf/main/profile-summary-card-output/react/2-most-commit-language.svg?v=4" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://github.com/Fputradf/Fputradf">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Fputradf/Fputradf/main/profile-summary-card-output/github_dark/3-stats.svg?v=3" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Fputradf/Fputradf/main/profile-summary-card-output/github/3-stats.svg?v=3" />
-      <img alt="GitHub Stats" src="https://raw.githubusercontent.com/Fputradf/Fputradf/main/profile-summary-card-output/github_dark/3-stats.svg?v=3" />
-    </picture>
+    <img alt="GitHub Stats" src="https://raw.githubusercontent.com/Fputradf/Fputradf/main/profile-summary-card-output/react/3-stats.svg?v=4" />
   </a>
   <a href="https://github.com/Fputradf/Fputradf">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Fputradf/Fputradf/main/profile-summary-card-output/github_dark/4-productive-time.svg?v=3" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Fputradf/Fputradf/main/profile-summary-card-output/github/4-productive-time.svg?v=3" />
-      <img alt="Productive Time" src="https://raw.githubusercontent.com/Fputradf/Fputradf/main/profile-summary-card-output/github_dark/4-productive-time.svg?v=3" />
-    </picture>
+    <img alt="Productive Time" src="https://raw.githubusercontent.com/Fputradf/Fputradf/main/profile-summary-card-output/react/4-productive-time.svg?v=4" />
   </a>
 </p>
 
