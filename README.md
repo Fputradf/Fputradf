@@ -5,7 +5,7 @@
 </picture>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=520&lines=Backend+Developer+%26+Software+Engineer;Laravel+%7C+Flutter+%7C+Docker+%7C+Machine+Learning" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=600&size=21&pause=1200&color=58A6FF&center=true&vCenter=true&width=560&lines=Backend+Developer+%26+Software+Engineer;Laravel+%7C+Flutter+%7C+Docker+%7C+Machine+Learning" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -14,11 +14,49 @@
   <a href="https://instagram.com/naathzu"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
 </p>
 
-[![](https://raw.githubusercontent.com/Fputradf/Fputradf/main/profile-summary-card-output/tokyonight/0-profile-details.svg?v=2)](https://github.com/Fputradf/Fputradf)
+<p align="center">
+  <a href="https://github.com/Fputradf/Fputradf">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Fputradf/Fputradf/main/profile-summary-card-output/github_dark/0-profile-details.svg?v=3" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Fputradf/Fputradf/main/profile-summary-card-output/github/0-profile-details.svg?v=3" />
+      <img alt="Profile Details" src="https://raw.githubusercontent.com/Fputradf/Fputradf/main/profile-summary-card-output/github_dark/0-profile-details.svg?v=3" />
+    </picture>
+  </a>
+</p>
 
-[![](https://raw.githubusercontent.com/Fputradf/Fputradf/main/profile-summary-card-output/tokyonight/1-repos-per-language.svg?v=2)](https://github.com/Fputradf/Fputradf) [![](https://raw.githubusercontent.com/Fputradf/Fputradf/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg?v=2)](https://github.com/Fputradf/Fputradf)
+<p align="center">
+  <a href="https://github.com/Fputradf/Fputradf">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Fputradf/Fputradf/main/profile-summary-card-output/github_dark/1-repos-per-language.svg?v=3" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Fputradf/Fputradf/main/profile-summary-card-output/github/1-repos-per-language.svg?v=3" />
+      <img alt="Repos per Language" src="https://raw.githubusercontent.com/Fputradf/Fputradf/main/profile-summary-card-output/github_dark/1-repos-per-language.svg?v=3" />
+    </picture>
+  </a>
+  <a href="https://github.com/Fputradf/Fputradf">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Fputradf/Fputradf/main/profile-summary-card-output/github_dark/2-most-commit-language.svg?v=3" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Fputradf/Fputradf/main/profile-summary-card-output/github/2-most-commit-language.svg?v=3" />
+      <img alt="Most Commit Language" src="https://raw.githubusercontent.com/Fputradf/Fputradf/main/profile-summary-card-output/github_dark/2-most-commit-language.svg?v=3" />
+    </picture>
+  </a>
+</p>
 
-[![](https://raw.githubusercontent.com/Fputradf/Fputradf/main/profile-summary-card-output/tokyonight/3-stats.svg?v=2)](https://github.com/Fputradf/Fputradf) [![](https://raw.githubusercontent.com/Fputradf/Fputradf/main/profile-summary-card-output/tokyonight/4-productive-time.svg?v=2)](https://github.com/Fputradf/Fputradf)
+<p align="center">
+  <a href="https://github.com/Fputradf/Fputradf">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Fputradf/Fputradf/main/profile-summary-card-output/github_dark/3-stats.svg?v=3" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Fputradf/Fputradf/main/profile-summary-card-output/github/3-stats.svg?v=3" />
+      <img alt="GitHub Stats" src="https://raw.githubusercontent.com/Fputradf/Fputradf/main/profile-summary-card-output/github_dark/3-stats.svg?v=3" />
+    </picture>
+  </a>
+  <a href="https://github.com/Fputradf/Fputradf">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Fputradf/Fputradf/main/profile-summary-card-output/github_dark/4-productive-time.svg?v=3" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Fputradf/Fputradf/main/profile-summary-card-output/github/4-productive-time.svg?v=3" />
+      <img alt="Productive Time" src="https://raw.githubusercontent.com/Fputradf/Fputradf/main/profile-summary-card-output/github_dark/4-productive-time.svg?v=3" />
+    </picture>
+  </a>
+</p>
 
 <h2 align="center">🛠️ Tech Stack</h2>
 
