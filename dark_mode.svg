@@ -7,7 +7,7 @@
     .header { font-weight: 700; }
     .label { font-weight: 600; }
   </style>
-  <rect x="0.5" y="0.5" width="1316" height="727" rx="8" fill="#0a1628" stroke="#38bdf8"/>
+  <rect x="0.5" y="0.5" width="1316" height="727" rx="8" fill="#0d1117" stroke="#30363d"/>
   <text x="28" y="34.6" fill="#c9d1d9" xml:space="preserve" font-size="8">@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@%%#               .-@@@#%@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@%%</text>
   <text x="28" y="44.2" fill="#c9d1d9" xml:space="preserve" font-size="8">@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@%@%@@@*.               ++*=%%@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@%</text>
   <text x="28" y="53.8" fill="#c9d1d9" xml:space="preserve" font-size="8">@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@%%*++=.                 .#%%%%%%%%%@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@%</text>
@@ -78,13 +78,13 @@
   <text x="28" y="677.8" fill="#c9d1d9" xml:space="preserve" font-size="8">*                                                               -%@%%%%%%*           +%*+*#%%%@%@-                                          </text>
   <text x="28" y="687.4" fill="#c9d1d9" xml:space="preserve" font-size="8">@#                                                               .*@@@@@@*           -@%%@@@@@@%@:                                          </text>
   <text x="28" y="697" fill="#c9d1d9" xml:space="preserve" font-size="8">%%.                                                                -#%%%%+           .%@@%%@@@@%@:                                          </text>
-  <text x="732" y="269" xml:space="preserve" font-size="16"><tspan fill="#1d4ed8">─</tspan><tspan fill="#38bdf8" class="header"> Fputradf@github </tspan><tspan fill="#1d4ed8">────────────────────────────────────────</tspan></text>
-  <text x="732" y="289" xml:space="preserve" font-size="16"><tspan fill="#60a5fa" class="label">. Uptime: </tspan><tspan fill="#1e3a5f">.....................</tspan><tspan fill="#7dd3fc"> 3 years, 1 month, 12 days</tspan></text>
-  <text x="732" y="309" xml:space="preserve" font-size="16"><tspan fill="#60a5fa" class="label">. Focus: </tspan><tspan fill="#1e3a5f">...............</tspan><tspan fill="#7dd3fc"> Backend &amp; Software Engineering</tspan></text>
-  <text x="732" y="329" xml:space="preserve" font-size="16"><tspan fill="#60a5fa" class="label">. Languages: </tspan><tspan fill="#1e3a5f">........</tspan><tspan fill="#7dd3fc"> Blade, TypeScript, Dart, JS, Python</tspan></text>
-  <text x="732" y="369" xml:space="preserve" font-size="16"><tspan fill="#1d4ed8">─</tspan><tspan fill="#38bdf8" class="header"> Contact </tspan><tspan fill="#1d4ed8">────────────────────────────────────────────────</tspan></text>
-  <text x="732" y="389" xml:space="preserve" font-size="16"><tspan fill="#60a5fa" class="label">. GitHub: </tspan><tspan fill="#1e3a5f">...........................</tspan><tspan fill="#7dd3fc"> github.com/Fputradf</tspan></text>
-  <text x="732" y="429" xml:space="preserve" font-size="16"><tspan fill="#1d4ed8">─</tspan><tspan fill="#38bdf8" class="header"> GitHub Stats </tspan><tspan fill="#1d4ed8">───────────────────────────────────────────</tspan></text>
-  <text x="732" y="449" xml:space="preserve" font-size="16"><tspan fill="#60a5fa" class="label">. Repos: </tspan><tspan fill="#1e3a5f">..............</tspan><tspan fill="#93c5fd"> 16</tspan><tspan fill="#1d4ed8"> | </tspan><tspan fill="#60a5fa" class="label">. Stars: </tspan><tspan fill="#1e3a5f">...............</tspan><tspan fill="#93c5fd"> 1</tspan></text>
-  <text x="732" y="469" xml:space="preserve" font-size="16"><tspan fill="#60a5fa" class="label">. Commits: </tspan><tspan fill="#1e3a5f">...........</tspan><tspan fill="#93c5fd"> 196</tspan><tspan fill="#1d4ed8"> | </tspan><tspan fill="#60a5fa" class="label">. Followers: </tspan><tspan fill="#1e3a5f">...........</tspan><tspan fill="#93c5fd"> 2</tspan></text>
+  <text x="732" y="269" xml:space="preserve" font-size="16"><tspan fill="#3d444d">─</tspan><tspan fill="#38bdf8" class="header"> Fputradf@github </tspan><tspan fill="#3d444d">────────────────────────────────────────</tspan></text>
+  <text x="732" y="289" xml:space="preserve" font-size="16"><tspan fill="#60a5fa" class="label">. Uptime: </tspan><tspan fill="#484f58">.....................</tspan><tspan fill="#7dd3fc"> 3 years, 1 month, 12 days</tspan></text>
+  <text x="732" y="309" xml:space="preserve" font-size="16"><tspan fill="#60a5fa" class="label">. Focus: </tspan><tspan fill="#484f58">...............</tspan><tspan fill="#7dd3fc"> Backend &amp; Software Engineering</tspan></text>
+  <text x="732" y="329" xml:space="preserve" font-size="16"><tspan fill="#60a5fa" class="label">. Languages: </tspan><tspan fill="#484f58">........</tspan><tspan fill="#7dd3fc"> Blade, TypeScript, Dart, JS, Python</tspan></text>
+  <text x="732" y="369" xml:space="preserve" font-size="16"><tspan fill="#3d444d">─</tspan><tspan fill="#38bdf8" class="header"> Contact </tspan><tspan fill="#3d444d">────────────────────────────────────────────────</tspan></text>
+  <text x="732" y="389" xml:space="preserve" font-size="16"><tspan fill="#60a5fa" class="label">. GitHub: </tspan><tspan fill="#484f58">...........................</tspan><tspan fill="#7dd3fc"> github.com/Fputradf</tspan></text>
+  <text x="732" y="429" xml:space="preserve" font-size="16"><tspan fill="#3d444d">─</tspan><tspan fill="#38bdf8" class="header"> GitHub Stats </tspan><tspan fill="#3d444d">───────────────────────────────────────────</tspan></text>
+  <text x="732" y="449" xml:space="preserve" font-size="16"><tspan fill="#60a5fa" class="label">. Repos: </tspan><tspan fill="#484f58">..............</tspan><tspan fill="#93c5fd"> 16</tspan><tspan fill="#3d444d"> | </tspan><tspan fill="#60a5fa" class="label">. Stars: </tspan><tspan fill="#484f58">...............</tspan><tspan fill="#93c5fd"> 1</tspan></text>
+  <text x="732" y="469" xml:space="preserve" font-size="16"><tspan fill="#60a5fa" class="label">. Commits: </tspan><tspan fill="#484f58">...........</tspan><tspan fill="#93c5fd"> 196</tspan><tspan fill="#3d444d"> | </tspan><tspan fill="#60a5fa" class="label">. Followers: </tspan><tspan fill="#484f58">...........</tspan><tspan fill="#93c5fd"> 2</tspan></text>
 </svg>
