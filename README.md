@@ -34,7 +34,7 @@
     <img alt="GitHub Stats" src="https://raw.githubusercontent.com/Fputradf/Fputradf/main/profile-summary-card-output/react/3-stats.svg?v=4" />
   </a>
   <a href="https://github.com/Fputradf/Fputradf">
-    <img alt="Productive Time" src="https://raw.githubusercontent.com/Fputradf/Fputradf/main/profile-summary-card-output/react/4-productive-time.svg?v=7" />
+    <img alt="Productive Time" src="profile-summary-card-output/react/4-productive-time.svg?v=8" />
   </a>
 </p>
 
