@@ -3,8 +3,8 @@ name: GitHub-Profile-Summary-Cards
 on:
   create:
   push:
-  schedule: # execute every 24 hours
-    - cron: "0 0 * * *"
+  schedule: # execute every 24 hours (00:00 WIB / UTC+7)
+    - cron: "0 17 * * *"
   workflow_dispatch:
 
 jobs:
@@ -19,5 +19,7 @@ jobs:
       - uses: vn7n24fzkq/github-profile-summary-cards@release
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TZ: Asia/Jakarta
         with:
           USERNAME: ${{ github.repository_owner }}
+          timeZone: Asia/Jakarta
